@@ -61,3 +61,34 @@ https://preeti007-lab.github.io/Linux-File-Integrity-Monitor/
 3. Select a file version to compare.
 4. Click Check Integrity.
 5. View the results.
+
+# Linux File Integrity Monitoring System
+
+A cybersecurity project developed using Linux Mint,
+Bash scripting, and SHA-256 hashing.
+
+## 📸 Project Screenshots
+
+### 1. Linux Monitoring Menu
+
+![Linux Monitoring Menu](screenshots/terminal-menu.png)
+
+### 2. Baseline Generation
+
+![Baseline Generation](screenshots/baseline.png)
+
+### 3. File Modification Detection
+
+![File Modification](screenshots/modification.png)
+
+### 4. File Deletion Detection
+
+![File Deletion](screenshots/deletion.png)
+
+### 5. Web Demo Interface
+
+![Web Interface](screenshots/web-interface.png)
+
+### 6. Web-Based Integrity Detection
+
+![Web Detection](screenshots/web-detection.png)

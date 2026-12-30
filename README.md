@@ -49,3 +49,15 @@ chmod +x monitor.sh
 - Email notifications
 - Interactive dashboard
 
+## 🌐 Live Web Demonstration
+
+Try the interactive File Integrity Monitoring demo:
+
+https://preeti007-lab.github.io/Linux-File-Integrity-Monitor/
+
+### How to Use
+1. Select an original file.
+2. Generate its SHA-256 baseline.
+3. Select a file version to compare.
+4. Click Check Integrity.
+5. View the results.

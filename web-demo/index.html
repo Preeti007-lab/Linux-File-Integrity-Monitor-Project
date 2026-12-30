@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>File Integrity Monitor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>🔐 File Integrity Monitor</h1>
+
+        <p>
+            Check whether a file has been modified
+            using SHA-256 hashing.
+        </p>
+
+        <section>
+            <h2>Step 1: Select Original File</h2>
+
+            <input type="file" id="originalFile">
+
+            <button id="generateBtn">
+                Generate Baseline
+            </button>
+
+            <p id="originalHash"></p>
+        </section>
+
+        <section>
+            <h2>Step 2: Select File to Compare</h2>
+
+            <input type="file" id="modifiedFile">
+
+            <button id="compareBtn">
+                Check Integrity
+            </button>
+
+            <p id="modifiedHash"></p>
+
+            <h3 id="result" aria-live="polite"></h3>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

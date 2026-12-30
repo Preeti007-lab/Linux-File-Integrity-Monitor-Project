@@ -53,7 +53,7 @@ chmod +x monitor.sh
 
 Try the interactive File Integrity Monitoring demo:
 
-https://preeti007-lab.github.io/Linux-File-Integrity-Monitor/
+https://preeti007-lab.github.io/Linux-File-Integrity-Monitor-Project/
 
 ### How to Use
 1. Select an original file.

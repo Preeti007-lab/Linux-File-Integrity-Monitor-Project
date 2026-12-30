@@ -1,0 +1,4 @@
+baseline.txt
+*.log
+monitored_files/*
+!monitored_files/.gitkeep
